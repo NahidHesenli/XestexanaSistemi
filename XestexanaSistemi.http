@@ -1,0 +1,6 @@
+@XestexanaSistemi_HostAddress = http://localhost:5188
+
+GET {{XestexanaSistemi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

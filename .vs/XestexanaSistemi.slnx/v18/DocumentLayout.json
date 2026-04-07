@@ -1,0 +1,808 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\xeste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\xeste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\hekim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\hekim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\controllers\\xestecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:controllers\\xestecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\palata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\palata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\qebul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\qebul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\laboratoriya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\laboratoriya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\yatis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\yatis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\resept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\resept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\sobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\sobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\models\\diaqnoz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:models\\diaqnoz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\palatadtos\\palataresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\palatadtos\\palataresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\yatismapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\yatismapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\laboratoriyamapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\laboratoriyamapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\hekimmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\hekimmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\palatamapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\palatamapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\qebulmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\qebulmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\resepmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\resepmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\sobemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\sobemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\xestemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\xestemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\yatisdtos\\yatisrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\yatisdtos\\yatisrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\mappers\\diaqnozmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:mappers\\diaqnozmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\yatisdtos\\yatisupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\yatisdtos\\yatisupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\yatisdtos\\yatisresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\yatisdtos\\yatisresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\xestedtos\\xesteupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\xestedtos\\xesteupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\xestedtos\\xesteresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\xestedtos\\xesteresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\xestedtos\\xesterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\xestedtos\\xesterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\sobedtos\\sobeupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\sobedtos\\sobeupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\sobedtos\\soberesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\sobedtos\\soberesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\sobedtos\\soberequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\sobedtos\\soberequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\reseptdtos\\reseptupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\reseptdtos\\reseptupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\reseptdtos\\reseptresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\reseptdtos\\reseptresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\reseptdtos\\reseptrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\reseptdtos\\reseptrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\qebuldtos\\qebulupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\qebuldtos\\qebulupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\qebuldtos\\qebulresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\qebuldtos\\qebulresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\qebuldtos\\qebulrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\qebuldtos\\qebulrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\palatadtos\\palataupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\palatadtos\\palataupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\palatadtos\\palatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\palatadtos\\palatarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\laboratoriyadtos\\laboratoriyaupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\laboratoriyadtos\\laboratoriyaupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\laboratoriyadtos\\laboratoriyaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\laboratoriyadtos\\laboratoriyaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\laboratoriyadtos\\laboratoriyarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\laboratoriyadtos\\laboratoriyarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\hekimdtos\\hekimupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\hekimdtos\\hekimupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\hekimdtos\\hekimresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\hekimdtos\\hekimresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\hekimdtos\\hekimrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\hekimdtos\\hekimrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\diaqnozdtos\\diaqnozupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\diaqnozdtos\\diaqnozupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\diaqnozdtos\\diaqnozresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\diaqnozdtos\\diaqnozresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|c:\\users\\vivex\\desktop\\backendim\\xestexanasistemi\\dtos\\diaqnozdtos\\diaqnozrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D222C4EC-5D80-1E0E-6F12-A8ECC7A03BD2}|XestexanaSistemi.csproj|solutionrelative:dtos\\diaqnozdtos\\diaqnozrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XesteController.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Controllers\\XesteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\XesteController.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Controllers\\XesteController.cs",
+              "RelativeToolTip": "Controllers\\XesteController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:40:52.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Palata.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Palata.cs",
+              "RelativeDocumentMoniker": "Models\\Palata.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Palata.cs",
+              "RelativeToolTip": "Models\\Palata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:34:39.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Xeste.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Xeste.cs",
+              "RelativeDocumentMoniker": "Models\\Xeste.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Xeste.cs",
+              "RelativeToolTip": "Models\\Xeste.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:24:43.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Qebul.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Qebul.cs",
+              "RelativeDocumentMoniker": "Models\\Qebul.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Qebul.cs",
+              "RelativeToolTip": "Models\\Qebul.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:26:37.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Laboratoriya.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Laboratoriya.cs",
+              "RelativeDocumentMoniker": "Models\\Laboratoriya.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Laboratoriya.cs",
+              "RelativeToolTip": "Models\\Laboratoriya.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:17:59.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hekim.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Hekim.cs",
+              "RelativeDocumentMoniker": "Models\\Hekim.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Hekim.cs",
+              "RelativeToolTip": "Models\\Hekim.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:26:46.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T15:59:14.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Yatis.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Yatis.cs",
+              "RelativeDocumentMoniker": "Models\\Yatis.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Yatis.cs",
+              "RelativeToolTip": "Models\\Yatis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:57:47.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Resept.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Resept.cs",
+              "RelativeDocumentMoniker": "Models\\Resept.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Resept.cs",
+              "RelativeToolTip": "Models\\Resept.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:04:01.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Sobe.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Sobe.cs",
+              "RelativeDocumentMoniker": "Models\\Sobe.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Sobe.cs",
+              "RelativeToolTip": "Models\\Sobe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:16:45.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Diaqnoz.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Diaqnoz.cs",
+              "RelativeDocumentMoniker": "Models\\Diaqnoz.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Models\\Diaqnoz.cs",
+              "RelativeToolTip": "Models\\Diaqnoz.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:56:06.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PalataResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\PalataDtos\\PalataResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\PalataDtos\\PalataResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\PalataDtos\\PalataResponse.cs",
+              "RelativeToolTip": "Dtos\\PalataDtos\\PalataResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:13:48.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-04T16:04:25.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:04:17.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "YatisMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\YatisMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\YatisMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\YatisMapper.cs",
+              "RelativeToolTip": "Mappers\\YatisMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T15:41:48.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LaboratoriyaMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\LaboratoriyaMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\LaboratoriyaMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\LaboratoriyaMapper.cs",
+              "RelativeToolTip": "Mappers\\LaboratoriyaMapper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:41:28.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HekimMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\HekimMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\HekimMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\HekimMapper.cs",
+              "RelativeToolTip": "Mappers\\HekimMapper.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:31:38.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PalataMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\PalataMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\PalataMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\PalataMapper.cs",
+              "RelativeToolTip": "Mappers\\PalataMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:10:12.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QebulMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\QebulMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\QebulMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\QebulMapper.cs",
+              "RelativeToolTip": "Mappers\\QebulMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T15:27:00.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ResepMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\ResepMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\ResepMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\ResepMapper.cs",
+              "RelativeToolTip": "Mappers\\ResepMapper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvyMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T15:34:03.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SobeMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\SobeMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\SobeMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\SobeMapper.cs",
+              "RelativeToolTip": "Mappers\\SobeMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T15:36:26.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "XesteMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\XesteMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\XesteMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\XesteMapper.cs",
+              "RelativeToolTip": "Mappers\\XesteMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:33:18.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "YatisRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\YatisDtos\\YatisRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\YatisDtos\\YatisRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\YatisDtos\\YatisRequest.cs",
+              "RelativeToolTip": "Dtos\\YatisDtos\\YatisRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:00:36.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DiaqnozMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\DiaqnozMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\DiaqnozMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Mappers\\DiaqnozMapper.cs",
+              "RelativeToolTip": "Mappers\\DiaqnozMapper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:58:59.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "YatisUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\YatisDtos\\YatisUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\YatisDtos\\YatisUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\YatisDtos\\YatisUpdate.cs",
+              "RelativeToolTip": "Dtos\\YatisDtos\\YatisUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:01:32.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "YatisResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\YatisDtos\\YatisResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\YatisDtos\\YatisResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\YatisDtos\\YatisResponse.cs",
+              "RelativeToolTip": "Dtos\\YatisDtos\\YatisResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:01:10.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "XesteUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\XesteDtos\\XesteUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\XesteDtos\\XesteUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\XesteDtos\\XesteUpdate.cs",
+              "RelativeToolTip": "Dtos\\XesteDtos\\XesteUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:32:52.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "XesteResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\XesteDtos\\XesteResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\XesteDtos\\XesteResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\XesteDtos\\XesteResponse.cs",
+              "RelativeToolTip": "Dtos\\XesteDtos\\XesteResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:31:58.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "XesteRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\XesteDtos\\XesteRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\XesteDtos\\XesteRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\XesteDtos\\XesteRequest.cs",
+              "RelativeToolTip": "Dtos\\XesteDtos\\XesteRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:31:21.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SobeUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\SobeDtos\\SobeUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\SobeDtos\\SobeUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\SobeDtos\\SobeUpdate.cs",
+              "RelativeToolTip": "Dtos\\SobeDtos\\SobeUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:18:51.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SobeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\SobeDtos\\SobeResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\SobeDtos\\SobeResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\SobeDtos\\SobeResponse.cs",
+              "RelativeToolTip": "Dtos\\SobeDtos\\SobeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:18:43.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SobeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\SobeDtos\\SobeRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\SobeDtos\\SobeRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\SobeDtos\\SobeRequest.cs",
+              "RelativeToolTip": "Dtos\\SobeDtos\\SobeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:18:32.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ReseptUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\ReseptDtos\\ReseptUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\ReseptDtos\\ReseptUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\ReseptDtos\\ReseptUpdate.cs",
+              "RelativeToolTip": "Dtos\\ReseptDtos\\ReseptUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:12:46.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ReseptResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\ReseptDtos\\ReseptResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\ReseptDtos\\ReseptResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\ReseptDtos\\ReseptResponse.cs",
+              "RelativeToolTip": "Dtos\\ReseptDtos\\ReseptResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:12:36.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ReseptRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\ReseptDtos\\ReseptRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\ReseptDtos\\ReseptRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\ReseptDtos\\ReseptRequest.cs",
+              "RelativeToolTip": "Dtos\\ReseptDtos\\ReseptRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:12:27.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "QebulUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\QebulDtos\\QebulUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\QebulDtos\\QebulUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\QebulDtos\\QebulUpdate.cs",
+              "RelativeToolTip": "Dtos\\QebulDtos\\QebulUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:41:01.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "QebulResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\QebulDtos\\QebulResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\QebulDtos\\QebulResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\QebulDtos\\QebulResponse.cs",
+              "RelativeToolTip": "Dtos\\QebulDtos\\QebulResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:40:52.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "QebulRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\QebulDtos\\QebulRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\QebulDtos\\QebulRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\QebulDtos\\QebulRequest.cs",
+              "RelativeToolTip": "Dtos\\QebulDtos\\QebulRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:40:42.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PalataUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\PalataDtos\\PalataUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\PalataDtos\\PalataUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\PalataDtos\\PalataUpdate.cs",
+              "RelativeToolTip": "Dtos\\PalataDtos\\PalataUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:14:00.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PalataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\PalataDtos\\PalataRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\PalataDtos\\PalataRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\PalataDtos\\PalataRequest.cs",
+              "RelativeToolTip": "Dtos\\PalataDtos\\PalataRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:13:37.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LaboratoriyaUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\LaboratoriyaDtos\\LaboratoriyaUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\LaboratoriyaDtos\\LaboratoriyaUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\LaboratoriyaDtos\\LaboratoriyaUpdate.cs",
+              "RelativeToolTip": "Dtos\\LaboratoriyaDtos\\LaboratoriyaUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:20:29.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LaboratoriyaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\LaboratoriyaDtos\\LaboratoriyaResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\LaboratoriyaDtos\\LaboratoriyaResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\LaboratoriyaDtos\\LaboratoriyaResponse.cs",
+              "RelativeToolTip": "Dtos\\LaboratoriyaDtos\\LaboratoriyaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:20:18.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LaboratoriyaRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\LaboratoriyaDtos\\LaboratoriyaRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\LaboratoriyaDtos\\LaboratoriyaRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\LaboratoriyaDtos\\LaboratoriyaRequest.cs",
+              "RelativeToolTip": "Dtos\\LaboratoriyaDtos\\LaboratoriyaRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:19:56.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "HekimUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\HekimDtos\\HekimUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\HekimDtos\\HekimUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\HekimDtos\\HekimUpdate.cs",
+              "RelativeToolTip": "Dtos\\HekimDtos\\HekimUpdate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:21:36.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "HekimResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\HekimDtos\\HekimResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\HekimDtos\\HekimResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\HekimDtos\\HekimResponse.cs",
+              "RelativeToolTip": "Dtos\\HekimDtos\\HekimResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:21:27.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "HekimRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\HekimDtos\\HekimRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\HekimDtos\\HekimRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\HekimDtos\\HekimRequest.cs",
+              "RelativeToolTip": "Dtos\\HekimDtos\\HekimRequest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:21:18.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DiaqnozUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\DiaqnozDtos\\DiaqnozUpdate.cs",
+              "RelativeDocumentMoniker": "Dtos\\DiaqnozDtos\\DiaqnozUpdate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\DiaqnozDtos\\DiaqnozUpdate.cs",
+              "RelativeToolTip": "Dtos\\DiaqnozDtos\\DiaqnozUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:03:40.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DiaqnozResponse.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\DiaqnozDtos\\DiaqnozResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\DiaqnozDtos\\DiaqnozResponse.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\DiaqnozDtos\\DiaqnozResponse.cs",
+              "RelativeToolTip": "Dtos\\DiaqnozDtos\\DiaqnozResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:03:29.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DiaqnozRequest.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\DiaqnozDtos\\DiaqnozRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\DiaqnozDtos\\DiaqnozRequest.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Backendim\\XestexanaSistemi\\Dtos\\DiaqnozDtos\\DiaqnozRequest.cs",
+              "RelativeToolTip": "Dtos\\DiaqnozDtos\\DiaqnozRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:03:20.556Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
